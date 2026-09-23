@@ -1,0 +1,478 @@
+.edu-resume-row {
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px 20px 20px;
+}
+
+.education-section {
+  flex: 1 1 0;
+  min-height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 14px;
+  background:
+    radial-gradient(
+      circle at 20% 30%,
+      rgba(130, 0, 255, 0.18),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(255, 120, 0, 0.16),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 50% 80%,
+      rgba(180, 70, 255, 0.1),
+      transparent 30%
+    ),
+    #050505;
+  border-radius: 18px;
+  border: 2px solid transparent;
+  background-clip: padding-box, border-box;
+  background-origin: padding-box, border-box;
+  background-image:
+    linear-gradient(#050505, #050505),
+    linear-gradient(135deg, #00eaff, #6c63ff, #d500ff, #ff009d);
+  box-shadow:
+    0 0 10px rgba(0, 234, 255, 0.25),
+    0 0 18px rgba(213, 0, 255, 0.22);
+}
+
+.education-box {
+  width: min(88%, 1100px);
+  margin: 0 auto;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.section-title {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+  font-size: clamp(1.5rem, 2.8vw, 2.2rem);
+  font-weight: 800;
+  margin: 0 auto 10px;
+  background: linear-gradient(90deg, #00eaff, #6c63ff, #d500ff, #ff009d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 12px rgba(153, 0, 255, 0.35);
+  padding: 0;
+}
+
+.education-intro {
+  padding: 8px 12px;
+  border-left: 3px solid #00ffff;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+}
+
+.education-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #e8ebf6;
+  margin-bottom: 6px;
+  animation: lineSlide 0.7s ease forwards;
+  opacity: 0;
+  transform: translateX(-60px);
+}
+
+.education-line:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.education-line:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.education-line:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.education-line:nth-child(4) {
+  animation-delay: 0.8s;
+}
+.education-line:nth-child(5) {
+  animation-delay: 1s;
+}
+
+.education-label {
+  display: inline-block;
+  min-width: 22px;
+  text-align: center;
+}
+
+.education-line strong {
+  color: #fff;
+}
+
+.edu-divider {
+  color: #8ab4ff;
+  margin: 0 4px;
+}
+
+@keyframes lineSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .education-section {
+    padding: 50px 15px;
+  }
+
+  .education-box {
+    padding: 30px 20px;
+  }
+
+  .education-line {
+    font-size: 0.86rem;
+  }
+}
+
+/* ================= RESUME SECTION ================= */
+.resume-section {
+  flex: 1 1 0;
+  min-height: 220px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 2px solid transparent;
+  background-clip: padding-box, border-box;
+  background-origin: padding-box, border-box;
+  background-image:
+    linear-gradient(#050505, #050505),
+    linear-gradient(135deg, #00ffff, #008cff, #8a2be2, #ff00ff, #ff1493);
+  box-shadow:
+    0 0 10px rgba(0, 255, 255, 0.25),
+    0 0 18px rgba(138, 43, 226, 0.2);
+}
+
+/* Resume Box */
+.resume-box {
+  padding: 0;
+  text-align: center;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  animation: resumeFromRight 1.2s ease-out forwards;
+}
+
+/* Resume Title */
+.resume-title {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0;
+
+  /* Neon text gradient */
+  background: linear-gradient(
+    90deg,
+    #00ffff,
+    #008cff,
+    #a855f7,
+    #ff00ff,
+    #ff1493
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: neonTitle 2s ease-in-out infinite alternate;
+}
+
+/* Description */
+.resume-description {
+  max-width: 700px;
+  margin: 0 auto 18px;
+  color: #e5e7eb;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding-top: 0;
+}
+
+/* Download Resume Button */
+.download-resume-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 22px;
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 50px;
+
+  /* Neon gradient background */
+  background: linear-gradient(
+    90deg,
+    #00c6ff,
+    #0072ff,
+    #8a2be2,
+    #ff00ff,
+    #ff1493
+  );
+
+  background-size: 250% 100%;
+  box-shadow:
+    0 0 10px rgba(0, 198, 255, 0.5),
+    0 0 25px rgba(255, 0, 255, 0.3);
+
+  transition: all 0.4s ease;
+}
+
+/* Download Icon */
+.download-icon {
+  font-size: 24px;
+  line-height: 1;
+  transition: transform 0.4s ease;
+}
+
+/* Hover Pop-up Effect */
+.download-resume-btn:hover {
+  color: white;
+  transform: translateY(-8px) scale(1.05);
+  background-position: 100% 50%;
+  box-shadow:
+    0 0 15px #00ffff,
+    0 0 30px #008cff,
+    0 0 45px #ff00ff;
+}
+
+/* Move download icon on hover */
+.download-resume-btn:hover .download-icon {
+  transform: translateY(5px);
+}
+
+/* ================= ANIMATIONS ================= */
+
+/* Content comes from right side when page loads */
+@keyframes resumeFromRight {
+  0% {
+    opacity: 0;
+    transform: translateX(120px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Neon title animation */
+@keyframes neonTitle {
+  from {
+    filter: drop-shadow(0 0 5px #00ffff);
+  }
+  to {
+    filter: drop-shadow(0 0 15px #ff00ff);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .edu-resume-row {
+    flex-direction: column;
+    padding: 20px 15px 30px;
+  }
+
+  .education-section,
+  .resume-section {
+    width: 100%;
+    flex: 1 1 auto;
+  }
+
+  .resume-section {
+    padding: 0;
+  }
+
+  .resume-box {
+    padding: 45px 25px;
+  }
+
+  .resume-title {
+    font-size: 35px;
+  }
+
+  .resume-description {
+    font-size: 16px;
+  }
+
+  .download-resume-btn {
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+}
+
+/* ================= CONTACT CSS ================= */
+/* Contact Section */
+.contact-section {
+  position: relative;
+  padding: 60px 0 80px;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(130, 0, 255, 0.18), transparent 28%),
+    radial-gradient(circle at 80% 70%, rgba(255, 120, 0, 0.16), transparent 28%),
+    radial-gradient(circle at 50% 80%, rgba(180, 70, 255, 0.10), transparent 30%),
+    linear-gradient(135deg, #08000f, #16002d, #21003d, #08000f);
+  overflow: hidden;
+}
+
+.contact-heading {
+  animation: contactSlideLeft 1s ease-out;
+}
+
+.contact-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  background: linear-gradient(90deg, #00eaff, #6c63ff, #d500ff, #ff009d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 12px rgba(153, 0, 255, 0.35);
+}
+
+.contact-subtitle {
+  color: #e8ebf6;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-top: 10px;
+  letter-spacing: 0.04em;
+}
+
+.contact-box {
+  width: min(100%, 700px);
+  margin: 0 auto;
+  padding: 28px 22px;
+  border-radius: 18px;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(rgba(10, 10, 10, 0.96), rgba(10, 10, 10, 0.96)) padding-box,
+    linear-gradient(135deg, #3b82f6, #9333ea, #ff00ff, #ff7b00) border-box;
+  box-shadow:
+    0 0 5px #3b82f6,
+    0 0 10px #9333ea,
+    0 0 15px #ff00ff,
+    inset 0 0 10px rgba(0, 255, 255, 0.08);
+  animation: contactSlideLeft 1s ease-out;
+}
+
+.form-label {
+  color: #e8ebf6;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.neon-input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.02) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 10px;
+  padding: 12px 14px;
+  transition: all 0.3s ease;
+}
+
+.neon-input::placeholder {
+  color: #8a8f9d;
+}
+
+.neon-input:focus {
+  border-color: #00eaff !important;
+  box-shadow: 0 0 10px rgba(0, 234, 255, 0.28), 0 0 18px rgba(130, 80, 255, 0.22);
+  outline: none;
+}
+
+textarea.neon-input {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.send-message-btn {
+  padding: 10px 24px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #ffffff;
+  border: 1px solid rgba(0, 234, 255, 0.7);
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(0, 234, 255, 0.14), rgba(175, 90, 255, 0.18));
+  box-shadow: 0 0 10px rgba(0, 234, 255, 0.18);
+  transition: all 0.3s ease;
+}
+
+.send-message-btn:hover {
+  color: #ffffff;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 0 12px rgba(0, 234, 255, 0.22), 0 0 18px rgba(130, 80, 255, 0.28);
+}
+
+.send-message-btn:active {
+  transform: translateY(-1px) scale(1);
+}
+
+/* Left Side Animation - Runs Once */
+@keyframes contactSlideLeft {
+  from { opacity: 0; transform: translateX(-100px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Neon Gradient Animation */
+@keyframes neonGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Neon Border Animation */
+@keyframes neonBorder {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 50px 15px 60px;
+  }
+
+  .contact-box {
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-title {
+    font-size: 1.9rem;
+  }
+
+  .contact-box {
+    padding: 18px 15px;
+  }
+
+  .send-message-btn {
+    width: 100%;
+  }
+}

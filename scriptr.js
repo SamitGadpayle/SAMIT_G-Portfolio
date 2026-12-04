@@ -56,7 +56,7 @@ const typingText = document.getElementById("typing-text");
 
 if (typingText) {
     const roles = [
-        "UI Designer"
+        "Frontend Developer"
     ];
 
     let roleIndex = 0;
